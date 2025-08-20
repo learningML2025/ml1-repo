@@ -1,0 +1,501 @@
+kunde_id,einkommen,alter,beschaeftigung_jahre,schulden,familienstand,risikofaktoren,klasse
+K0001,45795,56,33.3,22398,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0002,79131,41,3.5,11273,Ledig,Raucher + Schnelles Auto,Bedingt genehmigt
+K0003,52568,38,6.2,15524,Verheiratet,Raucher,Bedingt genehmigt
+K0004,37747,45,10.0,15590,Verheiratet,Raucher,Bedingt genehmigt
+K0005,21556,20,1.3,1253,Ledig,Raucher + Schnelles Auto,Abgelehnt
+K0006,48897,26,1.0,18122,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0007,28152,31,3.5,8121,Ledig,Raucher,Abgelehnt
+K0008,41873,35,7.8,17766,Ledig,Nichtraucher,Bedingt genehmigt
+K0009,54276,57,13.7,16189,Verheiratet,Nichtraucher,Genehmigt
+K0010,68044,58,28.1,12290,Ledig,Nichtraucher,Genehmigt
+K0011,47002,28,7.1,27861,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0012,26392,24,3.8,2306,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0013,40965,57,31.1,5636,Ledig,Schnelles Auto,Bedingt genehmigt
+K0014,50446,31,0.7,9370,Verheiratet,Nichtraucher,Genehmigt
+K0015,71523,66,19.8,14243,Ledig,Raucher,Bedingt genehmigt
+K0016,54855,30,7.3,34752,Ledig,Nichtraucher,Bedingt genehmigt
+K0017,64723,45,6.1,27453,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0018,60080,50,7.4,24402,Ledig,Nichtraucher,Bedingt genehmigt
+K0019,45797,26,1.9,4527,Ledig,Nichtraucher,Bedingt genehmigt
+K0020,82915,58,12.9,50000,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0021,57728,66,9.5,27641,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0022,23791,19,0.6,3440,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0023,25777,22,2.6,3554,Ledig,Nichtraucher,Abgelehnt
+K0024,61370,46,16.6,7633,Ledig,Nichtraucher,Genehmigt
+K0025,38680,69,24.2,16299,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0026,56918,40,19.3,13732,Ledig,Raucher,Bedingt genehmigt
+K0027,23423,19,1.0,12446,Verheiratet,Nichtraucher,Abgelehnt
+K0028,26154,33,12.9,10900,Ledig,Raucher + Schnelles Auto,Abgelehnt
+K0029,87597,57,0.5,12936,Verheiratet,Nichtraucher,Genehmigt
+K0030,80108,52,7.8,20964,Verheiratet,Raucher,Genehmigt
+K0031,19218,24,4.0,2809,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0032,77333,55,13.9,46562,Ledig,Raucher,Bedingt genehmigt
+K0033,59124,50,7.5,20514,Ledig,Nichtraucher,Genehmigt
+K0034,78484,47,8.3,50000,Witwe,Nichtraucher,Bedingt genehmigt
+K0035,35699,48,25.6,6393,Ledig,Nichtraucher,Genehmigt
+K0036,67745,42,22.5,30634,Verheiratet,Raucher,Genehmigt
+K0037,34538,19,0.4,11799,Verheiratet,Raucher,Abgelehnt
+K0038,49190,59,14.8,11150,Verheiratet,Nichtraucher,Genehmigt
+K0039,37368,37,1.5,3539,Ledig,Nichtraucher,Bedingt genehmigt
+K0040,45966,49,20.9,5380,Witwe,Schnelles Auto,Genehmigt
+K0041,72675,66,1.6,16728,Verheiratet,Schnelles Auto,Bedingt genehmigt
+K0042,79156,61,16.1,21521,Verheiratet,Raucher,Bedingt genehmigt
+K0043,53940,33,14.5,7804,Verheiratet,Nichtraucher,Genehmigt
+K0044,60316,43,4.8,5935,Ledig,Nichtraucher,Genehmigt
+K0045,76175,64,19.3,39329,Verheiratet,Raucher + Schnelles Auto,Bedingt genehmigt
+K0046,33125,22,3.0,3385,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0047,79078,45,1.3,49937,Ledig,Nichtraucher,Bedingt genehmigt
+K0048,56211,56,6.2,13581,Ledig,Raucher,Abgelehnt
+K0049,58289,48,28.0,19425,Ledig,Raucher,Genehmigt
+K0050,34347,19,0.7,20193,Verheiratet,Raucher,Abgelehnt
+K0051,58074,68,33.0,24969,Ledig,Nichtraucher,Bedingt genehmigt
+K0052,38373,48,0.7,5628,Verheiratet,Nichtraucher,Genehmigt
+K0053,46261,43,20.4,4375,Ledig,Raucher,Genehmigt
+K0054,63496,53,28.2,7128,Ledig,Schnelles Auto,Genehmigt
+K0055,47955,65,13.1,16688,Ledig,Schnelles Auto,Bedingt genehmigt
+K0056,35518,30,9.1,6742,Ledig,Schnelles Auto,Bedingt genehmigt
+K0057,48923,36,0.4,10456,Verheiratet,Raucher + Schnelles Auto,Bedingt genehmigt
+K0058,40486,36,1.7,5334,Ledig,Nichtraucher,Bedingt genehmigt
+K0059,52192,33,1.9,46065,Witwe,Nichtraucher,Bedingt genehmigt
+K0060,72098,46,19.8,49815,Ledig,Schnelles Auto,Bedingt genehmigt
+K0061,76732,63,7.9,31641,Verheiratet,Raucher,Bedingt genehmigt
+K0062,38807,25,6.1,12137,Ledig,Raucher,Abgelehnt
+K0063,69578,48,23.4,21320,Ledig,Nichtraucher,Genehmigt
+K0064,46233,30,5.7,2054,Verheiratet,Raucher,Genehmigt
+K0065,39683,30,11.6,6985,Ledig,Nichtraucher,Genehmigt
+K0066,75740,61,34.0,10761,Ledig,Raucher + Schnelles Auto,Bedingt genehmigt
+K0067,60354,52,33.0,23335,Ledig,Nichtraucher,Genehmigt
+K0068,26662,20,0.3,9099,Ledig,Nichtraucher,Abgelehnt
+K0069,34337,25,1.5,8067,Ledig,Nichtraucher,Bedingt genehmigt
+K0070,75080,44,7.4,23376,Verheiratet,Nichtraucher,Genehmigt
+K0071,23713,23,2.2,13450,Verheiratet,Schnelles Auto,Abgelehnt
+K0072,19015,22,1.6,15066,Verheiratet,Raucher,Abgelehnt
+K0073,41970,39,17.7,19275,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0074,30763,23,4.1,29442,Ledig,Schnelles Auto,Abgelehnt
+K0075,45562,27,2.4,6229,Witwe,Raucher,Bedingt genehmigt
+K0076,75543,66,21.7,8307,Ledig,Raucher,Genehmigt
+K0077,67131,67,28.6,15054,Ledig,Raucher,Bedingt genehmigt
+K0078,79238,40,17.3,43605,Ledig,Raucher,Genehmigt
+K0079,85393,67,22.4,12135,Ledig,Raucher,Bedingt genehmigt
+K0080,46499,32,4.3,19472,Ledig,Nichtraucher,Bedingt genehmigt
+K0081,44963,34,1.2,4875,Verheiratet,Nichtraucher,Genehmigt
+K0082,43290,28,5.5,14339,Verheiratet,Raucher,Abgelehnt
+K0083,27911,21,1.4,14214,Witwe,Raucher,Abgelehnt
+K0084,56508,38,7.0,4497,Ledig,Raucher,Bedingt genehmigt
+K0085,81745,63,4.7,14115,Verheiratet,Nichtraucher,Genehmigt
+K0086,54262,47,11.1,5902,Verheiratet,Raucher,Genehmigt
+K0087,47022,64,32.4,11974,Ledig,Raucher,Bedingt genehmigt
+K0088,35126,68,24.1,23052,Verheiratet,Schnelles Auto,Abgelehnt
+K0089,65854,68,3.8,15512,Ledig,Schnelles Auto,Abgelehnt
+K0090,34632,61,31.2,15694,Ledig,Nichtraucher,Bedingt genehmigt
+K0091,56069,64,20.6,22022,Verheiratet,Nichtraucher,Genehmigt
+K0092,69529,43,6.3,16548,Ledig,Nichtraucher,Bedingt genehmigt
+K0093,23622,23,2.5,4730,Ledig,Nichtraucher,Abgelehnt
+K0094,20590,20,0.9,5060,Verheiratet,Raucher + Schnelles Auto,Abgelehnt
+K0095,18117,23,1.4,3456,Ledig,Raucher,Abgelehnt
+K0096,52700,68,27.0,6373,Verheiratet,Raucher,Bedingt genehmigt
+K0097,32048,64,21.4,7562,Verheiratet,Nichtraucher,Genehmigt
+K0098,88245,50,10.9,4510,Witwe,Nichtraucher,Genehmigt
+K0099,19342,18,0.1,9728,Ledig,Nichtraucher,Abgelehnt
+K0100,47988,66,29.1,12068,Ledig,Raucher + Schnelles Auto,Abgelehnt
+K0101,81712,52,25.2,42746,Verheiratet,Schnelles Auto,Bedingt genehmigt
+K0102,56204,47,5.6,12417,Ledig,Nichtraucher,Genehmigt
+K0103,78303,35,7.8,50000,Ledig,Raucher,Bedingt genehmigt
+K0104,49096,50,11.5,13439,Verheiratet,Nichtraucher,Genehmigt
+K0105,33374,23,4.4,14038,Ledig,Raucher + Schnelles Auto,Abgelehnt
+K0106,62154,54,26.1,5908,Ledig,Schnelles Auto,Genehmigt
+K0107,85180,55,4.0,19318,Verheiratet,Schnelles Auto,Bedingt genehmigt
+K0108,48755,64,25.3,24771,Ledig,Raucher,Bedingt genehmigt
+K0109,23779,22,0.9,13708,Verheiratet,Nichtraucher,Abgelehnt
+K0110,35457,29,6.5,13065,Verheiratet,Schnelles Auto,Bedingt genehmigt
+K0111,45343,53,24.4,30677,Verheiratet,Raucher,Bedingt genehmigt
+K0112,69964,68,3.8,50000,Verheiratet,Nichtraucher,Abgelehnt
+K0113,88549,53,29.3,15058,Verheiratet,Raucher,Genehmigt
+K0114,49777,26,6.5,2741,Verheiratet,Raucher,Genehmigt
+K0115,26070,19,0.5,10478,Verheiratet,Nichtraucher,Abgelehnt
+K0116,36990,41,4.0,2340,Ledig,Nichtraucher,Bedingt genehmigt
+K0117,68356,67,18.1,35265,Ledig,Schnelles Auto,Abgelehnt
+K0118,85856,57,10.6,16254,Verheiratet,Schnelles Auto,Genehmigt
+K0119,62952,47,1.3,20725,Verheiratet,Schnelles Auto,Bedingt genehmigt
+K0120,24645,19,0.6,7124,Verheiratet,Nichtraucher,Abgelehnt
+K0121,78770,56,13.2,19247,Verheiratet,Nichtraucher,Genehmigt
+K0122,49846,67,23.1,2502,Verheiratet,Raucher,Bedingt genehmigt
+K0123,33300,64,6.4,8126,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0124,48922,63,33.7,12699,Verheiratet,Nichtraucher,Genehmigt
+K0125,50350,27,6.7,11273,Ledig,Raucher,Bedingt genehmigt
+K0126,22841,18,0.0,1894,Ledig,Nichtraucher,Abgelehnt
+K0127,54748,26,2.5,40300,Verheiratet,Schnelles Auto,Abgelehnt
+K0128,78854,63,28.0,6975,Verheiratet,Raucher,Genehmigt
+K0129,53752,56,5.0,43574,Ledig,Nichtraucher,Abgelehnt
+K0130,48365,28,9.2,6851,Verheiratet,Raucher,Bedingt genehmigt
+K0131,26622,29,1.4,2444,Verheiratet,Raucher,Abgelehnt
+K0132,85288,62,17.4,44384,Verheiratet,Schnelles Auto,Bedingt genehmigt
+K0133,21067,19,1.0,1401,Ledig,Nichtraucher,Abgelehnt
+K0134,49063,28,9.2,24058,Ledig,Nichtraucher,Bedingt genehmigt
+K0135,58863,39,4.7,3314,Ledig,Nichtraucher,Genehmigt
+K0136,68890,62,11.8,13510,Verheiratet,Raucher,Genehmigt
+K0137,48023,60,15.3,13335,Ledig,Raucher,Bedingt genehmigt
+K0138,53051,51,12.0,9727,Verheiratet,Raucher + Schnelles Auto,Genehmigt
+K0139,50491,64,19.1,33468,Ledig,Raucher,Abgelehnt
+K0140,23319,23,1.4,4347,Witwe,Raucher + Schnelles Auto,Abgelehnt
+K0141,54711,27,8.3,9512,Ledig,Nichtraucher,Genehmigt
+K0142,36122,26,7.4,32229,Ledig,Schnelles Auto,Abgelehnt
+K0143,52850,35,14.1,5298,Verheiratet,Nichtraucher,Genehmigt
+K0144,59866,54,12.0,9648,Verheiratet,Raucher,Genehmigt
+K0145,42564,42,15.1,25009,Verheiratet,Nichtraucher,Genehmigt
+K0146,72114,47,25.4,38628,Ledig,Raucher + Schnelles Auto,Bedingt genehmigt
+K0147,38436,66,16.9,9183,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0148,47676,37,14.0,3255,Verheiratet,Schnelles Auto,Genehmigt
+K0149,70600,54,9.8,12757,Verheiratet,Nichtraucher,Genehmigt
+K0150,89452,54,9.2,50000,Ledig,Raucher,Bedingt genehmigt
+K0151,78280,51,24.6,6851,Ledig,Nichtraucher,Genehmigt
+K0152,41593,63,1.8,3631,Witwe,Schnelles Auto,Bedingt genehmigt
+K0153,30726,64,31.0,27515,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0154,39551,34,14.4,13812,Ledig,Nichtraucher,Genehmigt
+K0155,74641,54,16.1,13196,Ledig,Nichtraucher,Genehmigt
+K0156,59192,59,11.7,41634,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0157,23295,22,2.1,1534,Ledig,Nichtraucher,Abgelehnt
+K0158,39516,57,16.9,20840,Verheiratet,Raucher,Bedingt genehmigt
+K0159,64080,62,30.8,36207,Ledig,Schnelles Auto,Bedingt genehmigt
+K0160,81756,60,24.5,38556,Ledig,Nichtraucher,Genehmigt
+K0161,84302,68,28.9,8580,Ledig,Nichtraucher,Genehmigt
+K0162,50164,31,6.7,2552,Ledig,Raucher + Schnelles Auto,Bedingt genehmigt
+K0163,42009,48,19.1,19675,Verheiratet,Schnelles Auto,Bedingt genehmigt
+K0164,48281,49,10.7,29668,Verheiratet,Raucher + Schnelles Auto,Bedingt genehmigt
+K0165,37491,67,10.7,5971,Ledig,Nichtraucher,Bedingt genehmigt
+K0166,37353,35,16.8,13831,Ledig,Raucher,Bedingt genehmigt
+K0167,79064,46,9.2,33915,Ledig,Nichtraucher,Bedingt genehmigt
+K0168,49288,46,3.0,25009,Ledig,Nichtraucher,Bedingt genehmigt
+K0169,43261,64,8.2,8868,Witwe,Nichtraucher,Bedingt genehmigt
+K0170,46335,64,30.0,34483,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0171,49982,55,26.2,12826,Ledig,Raucher,Bedingt genehmigt
+K0172,69375,44,4.3,4900,Verheiratet,Nichtraucher,Genehmigt
+K0173,24059,24,0.4,14629,Ledig,Nichtraucher,Abgelehnt
+K0174,53541,34,11.0,8603,Ledig,Nichtraucher,Genehmigt
+K0175,34967,19,0.4,3097,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0176,76125,48,8.9,47330,Ledig,Nichtraucher,Bedingt genehmigt
+K0177,44768,41,5.7,12123,Ledig,Raucher,Bedingt genehmigt
+K0178,34127,27,0.3,8046,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0179,86985,69,14.0,12878,Ledig,Schnelles Auto,Bedingt genehmigt
+K0180,81047,61,22.3,11159,Ledig,Nichtraucher,Genehmigt
+K0181,55291,67,30.5,33224,Verheiratet,Schnelles Auto,Abgelehnt
+K0182,67975,37,10.5,29802,Ledig,Raucher,Bedingt genehmigt
+K0183,40313,28,0.8,3956,Ledig,Nichtraucher,Bedingt genehmigt
+K0184,34780,53,6.5,19496,Ledig,Raucher,Abgelehnt
+K0185,72412,39,20.9,48172,Verheiratet,Raucher,Bedingt genehmigt
+K0186,25352,32,11.8,6531,Verheiratet,Schnelles Auto,Bedingt genehmigt
+K0187,60963,45,20.8,20544,Ledig,Raucher,Bedingt genehmigt
+K0188,52015,51,20.1,26774,Ledig,Raucher + Schnelles Auto,Bedingt genehmigt
+K0189,45098,29,6.9,22812,Verheiratet,Raucher,Bedingt genehmigt
+K0190,46561,40,5.4,13835,Ledig,Nichtraucher,Bedingt genehmigt
+K0191,62781,64,18.1,17496,Verheiratet,Nichtraucher,Genehmigt
+K0192,28238,19,0.7,8746,Verheiratet,Nichtraucher,Abgelehnt
+K0193,35831,31,6.9,12383,Verheiratet,Nichtraucher,Genehmigt
+K0194,28552,18,0.2,1468,Ledig,Raucher,Abgelehnt
+K0195,39847,66,28.2,21698,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0196,18968,19,0.6,3430,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0197,27200,22,2.4,9452,Ledig,Raucher,Abgelehnt
+K0198,58857,42,23.4,13529,Ledig,Nichtraucher,Genehmigt
+K0199,57911,40,3.1,13233,Ledig,Nichtraucher,Bedingt genehmigt
+K0200,48196,25,3.2,12863,Ledig,Schnelles Auto,Bedingt genehmigt
+K0201,53061,27,4.6,30201,Ledig,Nichtraucher,Bedingt genehmigt
+K0202,60659,63,23.7,13075,Verheiratet,Raucher,Bedingt genehmigt
+K0203,39033,45,27.0,6145,Verheiratet,Schnelles Auto,Genehmigt
+K0204,44614,30,8.9,19270,Verheiratet,Raucher,Bedingt genehmigt
+K0205,66116,35,13.6,27248,Verheiratet,Raucher,Bedingt genehmigt
+K0206,48616,32,5.3,16426,Verheiratet,Nichtraucher,Genehmigt
+K0207,61010,66,8.1,7413,Ledig,Raucher,Bedingt genehmigt
+K0208,24471,20,1.1,2404,Verheiratet,Nichtraucher,Abgelehnt
+K0209,57598,54,18.8,29206,Ledig,Raucher,Bedingt genehmigt
+K0210,54596,62,7.0,4871,Ledig,Nichtraucher,Genehmigt
+K0211,37611,32,13.1,3924,Ledig,Nichtraucher,Genehmigt
+K0212,77652,44,20.9,18955,Ledig,Raucher,Genehmigt
+K0213,20137,21,0.5,4024,Verheiratet,Raucher,Abgelehnt
+K0214,54489,66,6.6,25264,Verheiratet,Schnelles Auto,Abgelehnt
+K0215,43673,62,4.1,3725,Ledig,Raucher,Bedingt genehmigt
+K0216,41393,32,2.6,16137,Ledig,Raucher,Abgelehnt
+K0217,30337,21,2.2,18395,Ledig,Schnelles Auto,Abgelehnt
+K0218,56160,67,25.8,16475,Verheiratet,Nichtraucher,Genehmigt
+K0219,75390,45,14.9,11687,Ledig,Nichtraucher,Genehmigt
+K0220,34358,52,23.7,8267,Ledig,Raucher,Bedingt genehmigt
+K0221,68467,63,25.4,16390,Verheiratet,Nichtraucher,Genehmigt
+K0222,34456,20,0.8,4946,Verheiratet,Raucher,Abgelehnt
+K0223,20475,22,1.1,10570,Ledig,Raucher,Abgelehnt
+K0224,26533,20,1.4,18199,Ledig,Raucher,Abgelehnt
+K0225,25661,25,4.0,7418,Ledig,Nichtraucher,Bedingt genehmigt
+K0226,68400,47,23.9,3455,Witwe,Nichtraucher,Genehmigt
+K0227,72211,40,21.4,7716,Ledig,Nichtraucher,Genehmigt
+K0228,55421,37,5.0,38444,Ledig,Raucher,Abgelehnt
+K0229,41163,31,4.1,6552,Verheiratet,Raucher + Schnelles Auto,Bedingt genehmigt
+K0230,54506,28,4.1,18023,Ledig,Raucher + Schnelles Auto,Abgelehnt
+K0231,40435,39,17.9,11244,Verheiratet,Schnelles Auto,Bedingt genehmigt
+K0232,42629,41,18.6,14049,Verheiratet,Nichtraucher,Genehmigt
+K0233,25373,19,1.0,14234,Verheiratet,Schnelles Auto,Abgelehnt
+K0234,50709,31,11.7,17859,Witwe,Schnelles Auto,Genehmigt
+K0235,78519,51,15.9,15428,Verheiratet,Schnelles Auto,Genehmigt
+K0236,46916,45,25.3,15987,Ledig,Nichtraucher,Genehmigt
+K0237,23179,19,0.5,6565,Verheiratet,Nichtraucher,Abgelehnt
+K0238,76332,67,21.8,14826,Verheiratet,Nichtraucher,Genehmigt
+K0239,39074,63,6.4,18671,Ledig,Nichtraucher,Abgelehnt
+K0240,33292,69,21.9,9774,Verheiratet,Schnelles Auto,Bedingt genehmigt
+K0241,61238,52,18.0,10089,Verheiratet,Raucher + Schnelles Auto,Genehmigt
+K0242,41548,44,0.7,11246,Verheiratet,Raucher,Abgelehnt
+K0243,59817,38,12.7,3786,Verheiratet,Nichtraucher,Genehmigt
+K0244,29798,28,5.1,2978,Verheiratet,Schnelles Auto,Abgelehnt
+K0245,56223,35,13.8,31564,Verheiratet,Raucher + Schnelles Auto,Bedingt genehmigt
+K0246,28191,34,5.2,10455,Verheiratet,Schnelles Auto,Abgelehnt
+K0247,55364,57,28.9,14504,Ledig,Nichtraucher,Genehmigt
+K0248,60431,40,19.4,12493,Verheiratet,Nichtraucher,Genehmigt
+K0249,71224,40,1.8,2264,Witwe,Raucher,Bedingt genehmigt
+K0250,78355,63,12.4,43347,Verheiratet,Nichtraucher,Genehmigt
+K0251,45759,47,7.8,1480,Witwe,Nichtraucher,Genehmigt
+K0252,70144,42,9.3,5500,Ledig,Schnelles Auto,Genehmigt
+K0253,76857,67,28.0,27657,Ledig,Raucher,Bedingt genehmigt
+K0254,64921,49,4.1,24665,Verheiratet,Nichtraucher,Genehmigt
+K0255,46889,42,22.6,4047,Verheiratet,Schnelles Auto,Genehmigt
+K0256,60841,52,27.8,44758,Ledig,Nichtraucher,Bedingt genehmigt
+K0257,50997,38,16.9,30372,Ledig,Nichtraucher,Genehmigt
+K0258,88712,60,32.8,4214,Verheiratet,Raucher,Genehmigt
+K0259,61062,48,15.3,39215,Ledig,Raucher,Bedingt genehmigt
+K0260,51406,36,12.5,30580,Ledig,Nichtraucher,Bedingt genehmigt
+K0261,47656,33,11.2,16329,Verheiratet,Schnelles Auto,Genehmigt
+K0262,38081,42,17.9,20811,Ledig,Nichtraucher,Bedingt genehmigt
+K0263,77701,53,29.7,50000,Verheiratet,Raucher,Genehmigt
+K0264,71751,37,3.0,24250,Witwe,Nichtraucher,Genehmigt
+K0265,53313,37,16.9,16245,Verheiratet,Raucher,Bedingt genehmigt
+K0266,68659,55,6.5,15358,Ledig,Raucher,Bedingt genehmigt
+K0267,83583,54,8.0,12510,Ledig,Raucher,Genehmigt
+K0268,79848,36,11.5,14606,Ledig,Raucher + Schnelles Auto,Genehmigt
+K0269,78831,53,18.3,9184,Ledig,Nichtraucher,Genehmigt
+K0270,49194,66,28.1,29238,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0271,65447,37,3.6,45225,Ledig,Raucher,Bedingt genehmigt
+K0272,26329,22,1.5,698,Ledig,Nichtraucher,Abgelehnt
+K0273,48994,62,32.9,8684,Ledig,Schnelles Auto,Bedingt genehmigt
+K0274,78201,66,32.8,38622,Verheiratet,Raucher + Schnelles Auto,Bedingt genehmigt
+K0275,38384,41,0.4,2286,Verheiratet,Nichtraucher,Genehmigt
+K0276,58252,42,1.8,3930,Verheiratet,Nichtraucher,Genehmigt
+K0277,53047,27,6.9,21492,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0278,75785,37,17.2,10960,Verheiratet,Nichtraucher,Genehmigt
+K0279,42927,35,9.4,8807,Verheiratet,Schnelles Auto,Bedingt genehmigt
+K0280,30432,31,6.5,8248,Ledig,Nichtraucher,Bedingt genehmigt
+K0281,52360,68,33.2,15585,Verheiratet,Raucher,Bedingt genehmigt
+K0282,18597,24,3.5,2730,Ledig,Raucher,Abgelehnt
+K0283,56008,39,12.9,15145,Verheiratet,Nichtraucher,Genehmigt
+K0284,18097,19,0.9,7251,Verheiratet,Schnelles Auto,Abgelehnt
+K0285,41994,27,0.7,10962,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0286,43171,63,18.3,11326,Ledig,Schnelles Auto,Abgelehnt
+K0287,36823,58,34.5,5357,Verheiratet,Nichtraucher,Genehmigt
+K0288,80729,50,16.0,12023,Ledig,Nichtraucher,Genehmigt
+K0289,59450,68,7.3,13505,Ledig,Raucher,Abgelehnt
+K0290,46038,26,1.7,24133,Verheiratet,Raucher,Abgelehnt
+K0291,31530,33,5.6,8466,Ledig,Raucher,Abgelehnt
+K0292,25612,25,5.2,8861,Ledig,Raucher + Schnelles Auto,Abgelehnt
+K0293,40149,26,2.7,21790,Verheiratet,Raucher,Abgelehnt
+K0294,36125,45,26.5,6663,Ledig,Nichtraucher,Genehmigt
+K0295,59217,37,1.7,14041,Ledig,Schnelles Auto,Bedingt genehmigt
+K0296,51299,36,17.8,31933,Verheiratet,Nichtraucher,Genehmigt
+K0297,37763,29,5.9,3203,Verheiratet,Raucher,Bedingt genehmigt
+K0298,75096,51,24.5,14292,Verheiratet,Raucher,Genehmigt
+K0299,48058,61,29.6,3085,Ledig,Nichtraucher,Genehmigt
+K0300,36958,45,4.7,24607,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0301,72396,42,1.0,19317,Ledig,Schnelles Auto,Bedingt genehmigt
+K0302,80939,52,22.7,25289,Ledig,Raucher,Bedingt genehmigt
+K0303,32597,63,8.1,3935,Verheiratet,Schnelles Auto,Bedingt genehmigt
+K0304,38472,66,14.9,5340,Verheiratet,Raucher,Bedingt genehmigt
+K0305,27641,20,1.5,22461,Ledig,Raucher,Abgelehnt
+K0306,39493,36,4.1,1951,Verheiratet,Nichtraucher,Genehmigt
+K0307,77192,69,28.9,5001,Ledig,Raucher,Bedingt genehmigt
+K0308,49849,45,18.1,28055,Verheiratet,Nichtraucher,Genehmigt
+K0309,81631,66,1.4,49569,Ledig,Raucher,Abgelehnt
+K0310,79900,37,11.5,4236,Ledig,Raucher,Genehmigt
+K0311,79096,41,0.8,13082,Ledig,Nichtraucher,Genehmigt
+K0312,61649,36,3.1,15529,Verheiratet,Schnelles Auto,Bedingt genehmigt
+K0313,28587,24,0.8,7257,Ledig,Raucher + Schnelles Auto,Abgelehnt
+K0314,72752,58,9.6,30562,Verheiratet,Nichtraucher,Genehmigt
+K0315,75583,44,6.4,21079,Ledig,Raucher,Bedingt genehmigt
+K0316,86044,65,16.7,32570,Ledig,Nichtraucher,Genehmigt
+K0317,72755,37,5.6,19697,Verheiratet,Nichtraucher,Genehmigt
+K0318,80952,58,28.6,24661,Ledig,Schnelles Auto,Bedingt genehmigt
+K0319,34492,56,23.7,2948,Ledig,Nichtraucher,Bedingt genehmigt
+K0320,79363,36,15.9,20713,Ledig,Nichtraucher,Genehmigt
+K0321,38321,45,19.5,5452,Ledig,Schnelles Auto,Bedingt genehmigt
+K0322,58377,37,5.0,33035,Ledig,Nichtraucher,Bedingt genehmigt
+K0323,43395,57,31.5,8659,Ledig,Nichtraucher,Genehmigt
+K0324,43881,27,8.0,15993,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0325,29777,20,1.2,24132,Ledig,Raucher,Abgelehnt
+K0326,64624,60,3.1,27230,Ledig,Nichtraucher,Bedingt genehmigt
+K0327,73392,41,1.7,28653,Verheiratet,Nichtraucher,Genehmigt
+K0328,66027,55,8.1,15838,Ledig,Schnelles Auto,Bedingt genehmigt
+K0329,40007,28,3.8,18866,Ledig,Nichtraucher,Abgelehnt
+K0330,46390,54,5.2,18310,Verheiratet,Nichtraucher,Genehmigt
+K0331,79014,45,2.1,15621,Ledig,Raucher,Bedingt genehmigt
+K0332,56039,69,34.6,20797,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0333,22652,20,0.9,665,Verheiratet,Nichtraucher,Abgelehnt
+K0334,45724,32,4.2,10553,Witwe,Nichtraucher,Genehmigt
+K0335,18785,21,2.5,7237,Witwe,Nichtraucher,Abgelehnt
+K0336,72261,65,19.0,11323,Ledig,Schnelles Auto,Genehmigt
+K0337,76633,68,29.0,17235,Ledig,Raucher,Bedingt genehmigt
+K0338,25358,28,5.5,4282,Witwe,Nichtraucher,Bedingt genehmigt
+K0339,69420,53,34.8,40939,Ledig,Raucher,Bedingt genehmigt
+K0340,53951,38,1.0,17352,Verheiratet,Raucher + Schnelles Auto,Bedingt genehmigt
+K0341,51421,28,5.4,12054,Ledig,Nichtraucher,Bedingt genehmigt
+K0342,36960,37,16.7,9808,Ledig,Raucher + Schnelles Auto,Bedingt genehmigt
+K0343,47869,49,18.3,8434,Verheiratet,Schnelles Auto,Genehmigt
+K0344,37991,28,5.0,20406,Witwe,Nichtraucher,Bedingt genehmigt
+K0345,81971,64,28.3,42507,Verheiratet,Nichtraucher,Genehmigt
+K0346,66703,50,7.8,9683,Verheiratet,Raucher + Schnelles Auto,Bedingt genehmigt
+K0347,26137,33,7.3,14021,Ledig,Nichtraucher,Abgelehnt
+K0348,42611,33,12.1,5164,Witwe,Nichtraucher,Genehmigt
+K0349,44225,25,5.8,2902,Ledig,Schnelles Auto,Bedingt genehmigt
+K0350,50620,54,26.4,27737,Ledig,Schnelles Auto,Bedingt genehmigt
+K0351,58182,57,17.2,5456,Verheiratet,Nichtraucher,Genehmigt
+K0352,27101,20,1.7,5633,Witwe,Raucher,Abgelehnt
+K0353,35776,57,17.6,21293,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0354,60622,64,8.3,18049,Ledig,Nichtraucher,Bedingt genehmigt
+K0355,58782,46,13.4,12757,Witwe,Raucher,Bedingt genehmigt
+K0356,65750,42,21.4,19304,Ledig,Raucher,Bedingt genehmigt
+K0357,47145,49,7.7,28913,Ledig,Raucher,Abgelehnt
+K0358,48610,30,9.3,9820,Verheiratet,Nichtraucher,Genehmigt
+K0359,32016,28,7.5,2065,Ledig,Nichtraucher,Bedingt genehmigt
+K0360,52736,55,2.4,7390,Verheiratet,Raucher,Bedingt genehmigt
+K0361,29728,28,3.7,8966,Verheiratet,Schnelles Auto,Bedingt genehmigt
+K0362,50682,30,10.9,21482,Verheiratet,Raucher,Bedingt genehmigt
+K0363,74859,50,20.3,9067,Verheiratet,Raucher,Genehmigt
+K0364,82759,50,24.4,50000,Verheiratet,Nichtraucher,Genehmigt
+K0365,26316,29,0.7,10716,Ledig,Nichtraucher,Abgelehnt
+K0366,75703,35,6.4,6855,Ledig,Nichtraucher,Genehmigt
+K0367,50233,48,6.5,18916,Ledig,Nichtraucher,Genehmigt
+K0368,48156,62,10.5,8022,Ledig,Nichtraucher,Genehmigt
+K0369,51923,38,14.3,13554,Verheiratet,Nichtraucher,Genehmigt
+K0370,48092,27,2.6,7070,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0371,67261,53,14.6,18087,Ledig,Raucher,Bedingt genehmigt
+K0372,61128,60,33.7,24853,Verheiratet,Schnelles Auto,Bedingt genehmigt
+K0373,41867,57,34.2,1706,Ledig,Schnelles Auto,Bedingt genehmigt
+K0374,26224,23,3.7,5657,Ledig,Raucher,Abgelehnt
+K0375,45102,30,10.6,19300,Ledig,Raucher,Bedingt genehmigt
+K0376,74245,62,5.5,49302,Ledig,Raucher,Abgelehnt
+K0377,76475,40,21.1,50000,Witwe,Raucher,Bedingt genehmigt
+K0378,51616,45,5.7,25722,Ledig,Schnelles Auto,Bedingt genehmigt
+K0379,57794,36,17.7,29995,Verheiratet,Raucher,Genehmigt
+K0380,53091,64,11.9,23828,Verheiratet,Raucher,Bedingt genehmigt
+K0381,89396,67,17.5,5710,Verheiratet,Nichtraucher,Genehmigt
+K0382,71412,49,29.4,45351,Ledig,Schnelles Auto,Bedingt genehmigt
+K0383,31932,63,16.2,16736,Ledig,Schnelles Auto,Abgelehnt
+K0384,53399,34,15.9,14824,Ledig,Nichtraucher,Genehmigt
+K0385,81895,65,25.0,49585,Verheiratet,Nichtraucher,Genehmigt
+K0386,88229,55,0.7,9984,Ledig,Nichtraucher,Genehmigt
+K0387,54820,60,33.4,25248,Ledig,Schnelles Auto,Bedingt genehmigt
+K0388,58360,47,13.4,43802,Ledig,Schnelles Auto,Bedingt genehmigt
+K0389,52601,54,27.5,14393,Ledig,Nichtraucher,Genehmigt
+K0390,48753,57,18.1,14730,Verheiratet,Nichtraucher,Genehmigt
+K0391,42297,62,31.6,10453,Witwe,Nichtraucher,Bedingt genehmigt
+K0392,27171,24,0.7,860,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0393,71075,62,13.6,21950,Ledig,Raucher + Schnelles Auto,Bedingt genehmigt
+K0394,67598,37,9.7,4112,Verheiratet,Nichtraucher,Genehmigt
+K0395,56536,62,33.3,18252,Ledig,Raucher,Bedingt genehmigt
+K0396,36132,36,6.5,30068,Ledig,Nichtraucher,Bedingt genehmigt
+K0397,38275,59,17.5,7366,Verheiratet,Nichtraucher,Genehmigt
+K0398,79525,45,2.1,13454,Ledig,Nichtraucher,Genehmigt
+K0399,44270,57,11.8,25172,Ledig,Nichtraucher,Bedingt genehmigt
+K0400,71020,40,6.4,6709,Verheiratet,Schnelles Auto,Genehmigt
+K0401,19380,23,3.7,1880,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0402,57318,39,4.2,16932,Ledig,Nichtraucher,Genehmigt
+K0403,65517,67,28.7,8554,Verheiratet,Nichtraucher,Genehmigt
+K0404,74582,53,7.9,35093,Verheiratet,Nichtraucher,Genehmigt
+K0405,33273,59,0.9,6883,Verheiratet,Raucher,Abgelehnt
+K0406,53483,34,15.2,9573,Ledig,Schnelles Auto,Genehmigt
+K0407,42067,68,34.0,6255,Verheiratet,Nichtraucher,Genehmigt
+K0408,30406,64,4.6,11514,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0409,22357,23,3.4,1498,Ledig,Raucher,Abgelehnt
+K0410,30112,18,0.1,6358,Ledig,Nichtraucher,Abgelehnt
+K0411,66258,69,0.6,45948,Verheiratet,Nichtraucher,Abgelehnt
+K0412,39997,36,9.9,7820,Ledig,Raucher,Bedingt genehmigt
+K0413,40599,30,9.6,11792,Verheiratet,Schnelles Auto,Bedingt genehmigt
+K0414,28758,21,1.1,22803,Witwe,Raucher,Abgelehnt
+K0415,32291,25,1.5,2171,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0416,28808,22,3.5,6747,Verheiratet,Nichtraucher,Abgelehnt
+K0417,61049,39,4.5,26484,Ledig,Raucher,Abgelehnt
+K0418,59703,40,16.6,4877,Verheiratet,Nichtraucher,Genehmigt
+K0419,73556,43,24.4,9470,Witwe,Raucher,Genehmigt
+K0420,49256,37,6.7,8651,Verheiratet,Nichtraucher,Genehmigt
+K0421,45825,41,15.9,7317,Verheiratet,Raucher + Schnelles Auto,Genehmigt
+K0422,76005,58,24.4,9337,Ledig,Raucher,Genehmigt
+K0423,19742,23,2.9,7152,Ledig,Raucher,Abgelehnt
+K0424,25619,19,1.0,1582,Ledig,Raucher,Abgelehnt
+K0425,62491,39,14.8,21893,Verheiratet,Raucher,Genehmigt
+K0426,30082,53,33.5,11865,Verheiratet,Raucher,Genehmigt
+K0427,29937,34,0.3,3534,Ledig,Raucher + Schnelles Auto,Abgelehnt
+K0428,54315,32,6.2,6885,Ledig,Raucher,Bedingt genehmigt
+K0429,34017,59,25.0,2227,Ledig,Raucher,Bedingt genehmigt
+K0430,52520,50,0.7,8987,Verheiratet,Nichtraucher,Genehmigt
+K0431,50810,50,19.1,9764,Ledig,Nichtraucher,Genehmigt
+K0432,39839,30,2.6,19974,Ledig,Raucher,Abgelehnt
+K0433,53248,59,32.2,20015,Verheiratet,Nichtraucher,Genehmigt
+K0434,43257,26,6.3,15013,Verheiratet,Raucher,Bedingt genehmigt
+K0435,58273,53,22.8,11621,Ledig,Nichtraucher,Genehmigt
+K0436,48299,30,7.2,12460,Verheiratet,Nichtraucher,Genehmigt
+K0437,31261,20,0.2,13568,Verheiratet,Raucher,Abgelehnt
+K0438,53452,45,20.2,33161,Verheiratet,Schnelles Auto,Bedingt genehmigt
+K0439,36707,29,5.0,8137,Ledig,Nichtraucher,Bedingt genehmigt
+K0440,76390,62,7.7,50000,Ledig,Nichtraucher,Bedingt genehmigt
+K0441,48408,33,1.7,13672,Ledig,Nichtraucher,Bedingt genehmigt
+K0442,62854,59,29.4,41793,Verheiratet,Raucher,Abgelehnt
+K0443,58246,54,6.4,14657,Verheiratet,Nichtraucher,Genehmigt
+K0444,26837,19,0.8,6123,Verheiratet,Nichtraucher,Abgelehnt
+K0445,53501,68,4.4,22774,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0446,65062,56,8.7,10013,Ledig,Raucher,Bedingt genehmigt
+K0447,40534,26,6.1,25297,Verheiratet,Schnelles Auto,Abgelehnt
+K0448,35618,51,18.1,3978,Ledig,Raucher,Bedingt genehmigt
+K0449,72158,46,4.2,17132,Verheiratet,Schnelles Auto,Bedingt genehmigt
+K0450,76182,66,14.8,8522,Verheiratet,Nichtraucher,Genehmigt
+K0451,40655,60,25.1,27151,Ledig,Schnelles Auto,Abgelehnt
+K0452,49671,39,4.4,4561,Ledig,Raucher,Genehmigt
+K0453,59100,58,17.1,3940,Ledig,Nichtraucher,Genehmigt
+K0454,29999,19,0.2,4986,Ledig,Schnelles Auto,Abgelehnt
+K0455,67548,66,15.9,36899,Verheiratet,Raucher + Schnelles Auto,Abgelehnt
+K0456,32162,20,0.3,15872,Ledig,Nichtraucher,Abgelehnt
+K0457,52769,28,3.6,22939,Ledig,Schnelles Auto,Abgelehnt
+K0458,58675,48,3.0,2517,Ledig,Nichtraucher,Genehmigt
+K0459,62172,65,12.4,34219,Verheiratet,Nichtraucher,Genehmigt
+K0460,21163,24,1.3,14541,Ledig,Schnelles Auto,Abgelehnt
+K0461,35489,43,14.6,6865,Ledig,Raucher,Bedingt genehmigt
+K0462,41999,25,2.3,4688,Verheiratet,Raucher + Schnelles Auto,Bedingt genehmigt
+K0463,46839,32,1.3,16032,Ledig,Raucher,Bedingt genehmigt
+K0464,40744,55,9.4,25808,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0465,78908,63,23.0,14049,Ledig,Schnelles Auto,Genehmigt
+K0466,32295,23,0.6,10815,Verheiratet,Nichtraucher,Abgelehnt
+K0467,33228,23,4.4,6804,Verheiratet,Raucher,Abgelehnt
+K0468,76778,63,18.1,30068,Ledig,Nichtraucher,Genehmigt
+K0469,80357,50,22.7,50000,Ledig,Raucher + Schnelles Auto,Bedingt genehmigt
+K0470,42858,27,9.0,2771,Verheiratet,Nichtraucher,Bedingt genehmigt
+K0471,39594,38,8.2,1215,Verheiratet,Nichtraucher,Genehmigt
+K0472,76073,41,16.3,8003,Ledig,Nichtraucher,Genehmigt
+K0473,28776,22,0.5,14681,Ledig,Nichtraucher,Abgelehnt
+K0474,48642,65,30.4,10157,Ledig,Raucher,Bedingt genehmigt
+K0475,70595,38,10.0,32800,Ledig,Raucher,Genehmigt
+K0476,54610,35,11.6,22519,Verheiratet,Raucher,Bedingt genehmigt
+K0477,48288,42,1.9,22347,Ledig,Nichtraucher,Bedingt genehmigt
+K0478,44941,39,12.3,21529,Verheiratet,Raucher,Bedingt genehmigt
+K0479,79358,60,29.4,50000,Ledig,Nichtraucher,Bedingt genehmigt
+K0480,43241,30,7.0,14250,Ledig,Raucher,Bedingt genehmigt
+K0481,49995,39,0.9,5638,Ledig,Schnelles Auto,Bedingt genehmigt
+K0482,48950,60,17.7,33875,Verheiratet,Schnelles Auto,Bedingt genehmigt
+K0483,53850,26,0.4,32256,Witwe,Nichtraucher,Bedingt genehmigt
+K0484,66085,47,9.9,11410,Ledig,Schnelles Auto,Genehmigt
+K0485,69314,36,14.3,9985,Ledig,Nichtraucher,Genehmigt
+K0486,54539,49,30.2,40219,Verheiratet,Nichtraucher,Genehmigt
+K0487,79343,63,10.6,6873,Verheiratet,Nichtraucher,Genehmigt
+K0488,39131,49,6.7,9045,Verheiratet,Schnelles Auto,Bedingt genehmigt
+K0489,79673,40,18.3,38719,Verheiratet,Nichtraucher,Genehmigt
+K0490,89287,63,21.9,17905,Verheiratet,Nichtraucher,Genehmigt
+K0491,85476,59,14.8,33278,Ledig,Raucher,Genehmigt
+K0492,43537,32,4.5,21582,Witwe,Schnelles Auto,Abgelehnt
+K0493,74892,44,12.8,32113,Ledig,Schnelles Auto,Bedingt genehmigt
+K0494,50527,52,14.0,10896,Ledig,Nichtraucher,Genehmigt
+K0495,27032,34,3.0,10478,Ledig,Raucher,Abgelehnt
+K0496,76151,56,13.2,14633,Ledig,Nichtraucher,Genehmigt
+K0497,64932,45,11.1,38219,Ledig,Raucher,Bedingt genehmigt
+K0498,29874,23,4.7,11653,Ledig,Raucher,Abgelehnt
+K0499,49800,69,1.1,9927,Ledig,Raucher,Bedingt genehmigt
+K0500,40878,62,21.1,3239,Verheiratet,Nichtraucher,Genehmigt

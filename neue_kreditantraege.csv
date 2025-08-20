@@ -1,0 +1,51 @@
+kunde_id,einkommen,alter,beschaeftigung_jahre,schulden,familienstand,risikofaktoren
+K0001,45795,56,33.3,22398,Verheiratet,Nichtraucher
+K0002,79131,41,3.5,11273,Ledig,Raucher + Schnelles Auto
+K0003,52568,38,6.2,15524,Verheiratet,Raucher
+K0004,37747,45,10.0,15590,Verheiratet,Raucher
+K0005,21556,20,1.3,1253,Ledig,Raucher + Schnelles Auto
+K0006,48897,26,1.0,18122,Verheiratet,Nichtraucher
+K0007,28152,31,3.5,8121,Ledig,Raucher
+K0008,41873,35,7.8,17766,Ledig,Nichtraucher
+K0009,54276,57,13.7,16189,Verheiratet,Nichtraucher
+K0010,68044,58,28.1,12290,Ledig,Nichtraucher
+K0011,47002,28,7.1,27861,Verheiratet,Nichtraucher
+K0012,26392,24,3.8,2306,Verheiratet,Nichtraucher
+K0013,40965,57,31.1,5636,Ledig,Schnelles Auto
+K0014,50446,31,0.7,9370,Verheiratet,Nichtraucher
+K0015,71523,66,19.8,14243,Ledig,Raucher
+K0016,54855,30,7.3,34752,Ledig,Nichtraucher
+K0017,64723,45,6.1,27453,Verheiratet,Nichtraucher
+K0018,60080,50,7.4,24402,Ledig,Nichtraucher
+K0019,45797,26,1.9,4527,Ledig,Nichtraucher
+K0020,82915,58,12.9,50000,Verheiratet,Nichtraucher
+K0021,57728,66,9.5,27641,Verheiratet,Nichtraucher
+K0022,23791,19,0.6,3440,Verheiratet,Nichtraucher
+K0023,25777,22,2.6,3554,Ledig,Nichtraucher
+K0024,61370,46,16.6,7633,Ledig,Nichtraucher
+K0025,38680,69,24.2,16299,Verheiratet,Nichtraucher
+K0026,56918,40,19.3,13732,Ledig,Raucher
+K0027,23423,19,1.0,12446,Verheiratet,Nichtraucher
+K0028,26154,33,12.9,10900,Ledig,Raucher + Schnelles Auto
+K0029,87597,57,0.5,12936,Verheiratet,Nichtraucher
+K0030,80108,52,7.8,20964,Verheiratet,Raucher
+K0031,19218,24,4.0,2809,Verheiratet,Nichtraucher
+K0032,77333,55,13.9,46562,Ledig,Raucher
+K0033,59124,50,7.5,20514,Ledig,Nichtraucher
+K0034,78484,47,8.3,50000,Witwe,Nichtraucher
+K0035,35699,48,25.6,6393,Ledig,Nichtraucher
+K0036,67745,42,22.5,30634,Verheiratet,Raucher
+K0037,34538,19,0.4,11799,Verheiratet,Raucher
+K0038,49190,59,14.8,11150,Verheiratet,Nichtraucher
+K0039,37368,37,1.5,3539,Ledig,Nichtraucher
+K0040,45966,49,20.9,5380,Witwe,Schnelles Auto
+K0041,72675,66,1.6,16728,Verheiratet,Schnelles Auto
+K0042,79156,61,16.1,21521,Verheiratet,Raucher
+K0043,53940,33,14.5,7804,Verheiratet,Nichtraucher
+K0044,60316,43,4.8,5935,Ledig,Nichtraucher
+K0045,76175,64,19.3,39329,Verheiratet,Raucher + Schnelles Auto
+K0046,33125,22,3.0,3385,Verheiratet,Nichtraucher
+K0047,79078,45,1.3,49937,Ledig,Nichtraucher
+K0048,56211,56,6.2,13581,Ledig,Raucher
+K0049,58289,48,28.0,19425,Ledig,Raucher
+K0050,34347,19,0.7,20193,Verheiratet,Raucher
